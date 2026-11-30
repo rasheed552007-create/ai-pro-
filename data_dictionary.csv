@@ -1,0 +1,49 @@
+column,description
+timestamp,"Local observed timestamp; simulated ISO-like time, Asia/Amman"
+asset_id,Fictional station identifier
+stage,Functional production station
+shift,Simulated shift A:06-14 B:14-22
+production_state,"RUNNING, BREAKDOWN_STOP or PLANNED_STOP"
+active_maintenance_event_id,"Current known maintenance ID; use only for audit, not predictor"
+failure_in_next_24h,"Future breakdown within 24 elapsed clock hours, only meaningful for RUNNING rows"
+hours_to_next_breakdown,Future-derived time to failure in hours; NEVER A FEATURE
+split,Chronological train/validation/test partition; not a feature
+operating_hours_estimate,Synthetic cumulative machine operating hours
+production_load_pct,Synthetic equipment load percentage
+motor_current_a,Motor current in amperes
+vibration_rms_mm_s,RMS motor or gearbox vibration in mm/s
+motor_temp_c,Motor temperature Celsius
+conveyor_speed_m_min,Conveyor belt speed m/min
+drum_speed_rpm,Rotating drum revolutions per minute
+pump_pressure_bar,Batter pump outlet pressure bar
+batter_temp_c,Batter process temperature Celsius
+oil_temp_c,Oil temperature Celsius; non-certified simulator value
+oil_flow_l_min,Circulating oil flow L/min
+heater_duty_pct,Approximate heater duty percent
+freezer_air_temp_c,Freezer air temperature Celsius
+fan_vibration_mm_s,Evaporator fan vibration RMS mm/s
+packaging_rate_pcs_min,Nominal packaging pieces per minute
+event_id,Unique synthetic maintenance record ID
+maintenance_type,PLANNED_PREVENTIVE or BREAKDOWN_CORRECTIVE
+failure_mode,"Simulated fault description, or preventive task"
+affected_subassembly,Primary part/assembly affected
+failure_detected_at,When fault was noticed; blank for preventive
+maintenance_started_at,Repair/maintenance start timestamp
+maintenance_completed_at,Repair/maintenance completion timestamp
+complexity_score,Maintenance complexity: 1 simple; 2 moderate; 3 very complex
+complexity_definition,Plain English complexity
+repair_duration_min,Duration of hands-on maintenance interval
+response_delay_min,Minutes between fault detection and repair start; blank for planned
+event_notes,Synthetic event notes
+machine_identification_status,States that manufacturer/model are NOT verified
+asset_type,Simulated station class
+modeled_failure_mode,Illustrative scripted failure scenario
+main_degradation_signal,Primary simulated early-warning sensor
+focus_subassembly,Subassembly selected for modeling
+manufacturer,Asset-register nameplate manufacturer; populated for ZNG-05 only (user-supplied)
+machine_name,Asset-register nameplate machine name; populated for ZNG-05 only
+model_from_nameplate,Asset-register nameplate model string; exact M6 6 TFF documentation still needed
+manufacturing_number,"Asset-register manufacturer identifier, not evidence of manufacture date"
+order_number,Asset-register manufacturer order number
+identity_evidence,Origin and limitations of asset identification
+sensor_configuration_status,Indicates actual channel presence and calibration not verified
