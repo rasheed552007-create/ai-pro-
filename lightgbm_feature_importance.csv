@@ -1,0 +1,33 @@
+Feature,Importance
+num__operating_hours_estimate,6400
+num__motor_temp_c,3219
+num__motor_current_a,2595
+num__production_load_pct,2558
+num__vibration_rms_mm_s,2049
+num__fan_vibration_mm_s,1039
+num__drum_speed_rpm,930
+cat__shift_A,886
+num__oil_flow_l_min,819
+num__pump_pressure_bar,560
+num__freezer_air_temp_c,512
+num__conveyor_speed_m_min,498
+num__oil_temp_c,392
+num__heater_duty_pct,391
+cat__shift_B,272
+num__packaging_rate_pcs_min,245
+num__batter_temp_c,212
+cat__asset_id_ZNG-07,191
+cat__asset_id_ZNG-01,123
+cat__asset_id_ZNG-05,114
+cat__asset_id_ZNG-04,113
+cat__asset_id_ZNG-06,64
+cat__asset_id_ZNG-03,60
+cat__asset_id_ZNG-02,53
+cat__stage_Packaging Conveyor,44
+cat__stage_Raw Material Conveyor,28
+cat__stage_Continuous Fryer,18
+cat__stage_Breading Drum,16
+cat__stage_IQF Freezer,14
+cat__stage_Batter Applicator,9
+cat__stage_Marination Tumbler,5
+cat__production_state_RUNNING,0
