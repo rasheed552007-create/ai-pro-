@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+joblib
+lightgbm
+scikit-learn
+plotly
+reportlab
+chromadb
+sentence-transformers
+torch
